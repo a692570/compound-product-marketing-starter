@@ -1,0 +1,68 @@
+{
+  "name": "compound-product-marketing-starter",
+  "version": "1.0.0",
+  "description": "A simplified 3-step workflow for creating compounding product marketing",
+  "author": "Compound Marketing Studio",
+  "type": "plugin",
+  "entryPoint": "workflows/plan.md",
+  "workflows": [
+    {
+      "id": "plan",
+      "name": "Plan",
+      "description": "Define strategy, positioning, and messaging foundation",
+      "file": "workflows/plan.md",
+      "inputs": ["product_name", "key_benefit", "target_audience"],
+      "outputs": ["strategy_doc"]
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "description": "Generate core marketing assets from strategy",
+      "file": "workflows/create.md",
+      "inputs": ["strategy_doc"],
+      "outputs": ["landing_page", "email_sequence", "social_posts"]
+    },
+    {
+      "id": "compound",
+      "name": "Compound",
+      "description": "Transform and multiply assets across formats",
+      "file": "workflows/compound.md",
+      "inputs": ["core_assets"],
+      "outputs": ["expanded_content_library"]
+    }
+  ],
+  "agents": [
+    {
+      "id": "strategist",
+      "name": "Strategist",
+      "description": "Develops positioning, messaging, and strategic foundation",
+      "file": "agents/strategist.md"
+    },
+    {
+      "id": "copywriter",
+      "name": "Copywriter",
+      "description": "Creates compelling copy and marketing content",
+      "file": "agents/copywriter.md"
+    }
+  ],
+  "templates": [
+    {
+      "id": "landing-page",
+      "name": "Landing Page",
+      "file": "templates/landing-page.md"
+    },
+    {
+      "id": "email-sequence",
+      "name": "Email Sequence",
+      "file": "templates/email-sequence.md"
+    },
+    {
+      "id": "social-posts",
+      "name": "Social Posts",
+      "file": "templates/social-posts.md"
+    }
+  ],
+  "tags": ["marketing", "product-marketing", "content-creation", "starter"],
+  "complexity": "beginner",
+  "estimated_time": "5 minutes setup, 1 hour first run"
+}
